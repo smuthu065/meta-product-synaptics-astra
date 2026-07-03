@@ -59,3 +59,5 @@ CFLAGS:remove:pn-telemetry = "-DENABLE_MTLS"
 
 # version.txt details update
 INHERIT += "repo-info"
+
+EXTRA_FW_DEPENDS += "virtual/kernel:do_deploy"
